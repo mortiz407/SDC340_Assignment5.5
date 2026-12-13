@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/txtProfileGoalsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_profile_goals"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="#D1D5DB"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp"
+        android:layout_marginBottom="28dp" />
+
+    <EditText
+        android:id="@+id/etCurrentWeight"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="@string/hint_current_weight"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:background="#80CBC4"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/etHeight"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="@string/hint_height"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:background="#80CBC4"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="24dp" />
+
+    <RadioGroup
+        android:id="@+id/rgFitnessGoal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#80CBC4"
+        android:padding="20dp"
+        android:layout_marginBottom="28dp">
+
+        <RadioButton
+            android:id="@+id/rbCutWeight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/goal_cut"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbMaintainWeight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/goal_maintain"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rbLeanBulk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/goal_bulk"
+            android:textStyle="bold" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnCalculateSaveGoals"
+        android:layout_width="240dp"
+        android:layout_height="60dp"
+        android:text="@string/btn_calculate_save"
+        android:backgroundTint="#42A5F5"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+</LinearLayout>

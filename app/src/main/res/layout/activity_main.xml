@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/txtMainTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_dashboard"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="#D1D5DB"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <ImageView
+        android:id="@+id/ivAppLogo"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/img_fitness"
+        android:contentDescription="@string/app_name"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:id="@+id/layoutCalorieSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#D1D5DB"
+        android:padding="24dp"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:id="@+id/txtDailySummaryHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/header_daily_summary"
+            android:textStyle="bold"
+            android:textColor="#111827"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtCalorieStats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/placeholder_calorie_stats"
+            android:textAlignment="center"
+            android:textColor="#1F2937"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnLogWorkout"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="@string/btn_log_workout"
+        android:backgroundTint="#00796B"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnLogMeal"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="@string/btn_log_meal"
+        android:backgroundTint="#D1D5DB"
+        android:textColor="#111827"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnProfileGoals"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="@string/btn_profile_goals"
+        android:backgroundTint="#00796B"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/txtWorkoutLogger"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="@string/title_workout_logger"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="#D1D5DB"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp"
+        android:layout_marginBottom="24dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingEnd="12dp">
+
+            <TextView
+                android:id="@+id/txtExerciseLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_exercise_name"
+                android:background="#D1D5DB"
+                android:padding="6dp"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+
+            <Spinner
+                android:id="@+id/spinnerExerciseName"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="#00796B"
+                android:layout_marginBottom="24dp" />
+
+            <TextView
+                android:id="@+id/txtRepsLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_reps"
+                android:background="#D1D5DB"
+                android:padding="6dp"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+
+            <Spinner
+                android:id="@+id/spinnerReps"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="#00796B"
+                android:layout_marginBottom="24dp" />
+
+            <TextView
+                android:id="@+id/txtSetsLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_sets"
+                android:background="#D1D5DB"
+                android:padding="6dp"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+
+            <Spinner
+                android:id="@+id/spinnerSets"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="#00796B" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.3"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtTotalWorkoutHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/header_total_workout"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="#00796B"
+                android:padding="10dp" />
+
+            <TableLayout
+                android:id="@+id/tableTotalWorkout"
+                android:layout_width="match_parent"
+                android:layout_height="260dp"
+                android:background="#D1D5DB"
+                android:stretchColumns="*">
+
+                <TableRow android:padding="8dp">
+                    <TextView android:text="@string/col_exercise" android:textStyle="bold" android:textSize="12sp" />
+                    <TextView android:text="@string/col_sets" android:textStyle="bold" android:textSize="12sp" />
+                    <TextView android:text="@string/col_reps" android:textStyle="bold" android:textSize="12sp" />
+                </TableRow>
+            </TableLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnAddExercise"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="@string/btn_add_exercise"
+        android:backgroundTint="#00796B"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btnSaveWorkout"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="@string/btn_save_workout"
+        android:backgroundTint="#42A5F5"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

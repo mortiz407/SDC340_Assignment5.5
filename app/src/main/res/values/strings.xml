@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Fit Track</string>
+    <string name="title_dashboard">FitTrack Mobile</string>
+    <string name="header_daily_summary">DAILY CALORIE SUMMARY</string>
+    <string name="placeholder_calorie_stats">2,200 Goal | 0 Food\n0 Burned | 2,200 Remaining</string>
+    <string name="btn_log_workout">LOG WORKOUT</string>
+    <string name="btn_log_meal">LOG MEAL / FOOD</string>
+    <string name="btn_profile_goals">MY PROFILE &amp; GOALS</string>
+    <string name="title_workout_logger">Workout Logger</string>
+    <string name="label_exercise_name">Exercise Name</string>
+    <string name="label_reps">REPS</string>
+    <string name="label_sets">SETS</string>
+    <string name="header_total_workout">Total workout</string>
+    <string name="col_exercise">Exercise</string>
+    <string name="col_sets">Sets</string>
+    <string name="col_reps">Reps</string>
+    <string name="btn_add_exercise">ADD TO WORKOUT</string>
+    <string name="btn_save_workout">SAVE &amp; RETURN</string>
+    <string name="title_nutrition_tracker">Nutrition Tracker</string>
+    <string name="label_breakfast">Breakfast</string>
+    <string name="label_lunch">Lunch</string>
+    <string name="label_dinner">Dinner</string>
+    <string name="label_snacks">Snacks</string>
+    <string name="hint_calories_intake">Calories intake</string>
+    <string name="btn_save_nutrition">SAVE NUTRITION</string>
+    <string name="title_profile_goals">Profile &amp; Goals</string>
+    <string name="hint_current_weight">Current Weight (lbs):</string>
+    <string name="hint_height">Height (in):</string>
+    <string name="goal_cut">Cut / Lose Weight</string>
+    <string name="goal_maintain">Maintain Weight</string>
+    <string name="goal_bulk">Lean Bulk / Gain</string>
+    <string name="btn_calculate_save">CALCULATE &amp; SAVE GOALS</string>
+</resources>

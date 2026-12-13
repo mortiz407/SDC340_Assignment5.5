@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtNutrition"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/title_nutrition_tracker"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:background="#D1D5DB"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/txtBreakfastHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_breakfast"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:background="#80CBC4"
+            android:padding="8dp" />
+        <Spinner
+            android:id="@+id/spinnerBreakfast"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp" />
+        <EditText
+            android:id="@+id/etBreakfastCalories"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="@string/hint_calories_intake"
+            android:textColorHint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:background="#1976D2"
+            android:paddingHorizontal="12dp"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtLunchHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_lunch"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:background="#80CBC4"
+            android:padding="8dp" />
+        <Spinner
+            android:id="@+id/spinnerLunch"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp" />
+        <EditText
+            android:id="@+id/etLunchCalories"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="@string/hint_calories_intake"
+            android:textColorHint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:background="#1976D2"
+            android:paddingHorizontal="12dp"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtDinnerHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_dinner"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:background="#80CBC4"
+            android:padding="8dp" />
+        <Spinner
+            android:id="@+id/spinnerDinner"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp" />
+        <EditText
+            android:id="@+id/etDinnerCalories"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="@string/hint_calories_intake"
+            android:textColorHint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:background="#1976D2"
+            android:paddingHorizontal="12dp"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtSnacksHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_snacks"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:background="#80CBC4"
+            android:padding="8dp" />
+        <Spinner
+            android:id="@+id/spinnerSnacks"
+            android:layout_width="180dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp" />
+        <EditText
+            android:id="@+id/etSnacksCalories"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="@string/hint_calories_intake"
+            android:textColorHint="#FFFFFF"
+            android:textColor="#FFFFFF"
+            android:background="#1976D2"
+            android:paddingHorizontal="12dp"
+            android:inputType="number"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnSaveNutrition"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_save_nutrition"
+            android:backgroundTint="#00796B"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
